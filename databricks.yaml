@@ -4,7 +4,7 @@ bundle:
 variables:
   pause_mode:
     description:  job pause description
-    default: UNPAUSED
+    default: PAUSED
 
 include:
   - resources/seach_job.job.yaml
@@ -13,8 +13,6 @@ targets:
   dev:
     mode: development
     default: true
-    variables:
-      pause_mode: UNPAUSED
 
   prod:
     mode: production
